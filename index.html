@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitFlow - Interactive Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Git<span>Flow.</span></div>
+
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#branching">Branching</a>
+        <a href="#commands">Commands</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <button id="themeBtn">☀</button>
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </div>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <span class="tag">WELCOME TO GITFLOW</span>
+        <h1>Build. Branch.<br><span>Innovate.</span></h1>
+        <p>
+            Discover Git branching and manage your
+            projects with smart version control.
+        </p>
+        <a href="#about" class="btn">Explore Now ↗</a>
+    </div>
+
+    <div class="hero-card">
+        <div class="circle">GIT</div>
+        <h2>Version Control</h2>
+        <p>Manage your code. Track your progress.</p>
+        <div class="progress">
+            <div></div>
+        </div>
+        <small>Project Progress 85%</small>
+    </div>
+</section>
+
+<section id="about">
+    <span class="tag">ABOUT US</span>
+    <h1>What is Git?</h1>
+    <p class="description">
+        Git is a distributed version control system
+        that helps developers track changes,
+        manage code and work together.
+    </p>
+
+    <div class="info-cards">
+        <div class="card">
+            <h2>01</h2>
+            <h3>Track Changes</h3>
+            <p>Track every change in your project.</p>
+        </div>
+
+        <div class="card">
+            <h2>02</h2>
+            <h3>Team Work</h3>
+            <p>Work together with other developers.</p>
+        </div>
+
+        <div class="card">
+            <h2>03</h2>
+            <h3>Save Versions</h3>
+            <p>Manage different versions easily.</p>
+        </div>
+    </div>
+</section>
+
+<section id="branching" class="branch-section">
+    <span class="tag">GIT BRANCHING</span>
+    <h1>Explore Branching</h1>
+    <p class="description">
+        Branching helps developers work on
+        different features independently.
+    </p>
+
+    <div class="branch-box">
+        <div class="branch main">Main Branch</div>
+        <div class="branch-lines">
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+        <div class="branch-list">
+            <div class="branch feature">Feature Branch</div>
+            <div class="branch dev">Development Branch</div>
+        </div>
+        <p class="branch-note">
+            Create separate branches and merge changes
+            into the main project.
+        </p>
+    </div>
+</section>
+
+<section id="commands">
+    <span class="tag">LEARN GIT</span>
+    <h1>Git Commands</h1>
+    <p class="description">
+        Click the copy button to copy any command.
+    </p>
+
+    <div class="command-grid">
+
+        <div class="command-card">
+            <h3>Initialize</h3>
+            <code>git init</code>
+            <p>Creates a new Git repository.</p>
+            <button class="copy-btn">Copy Command</button>
+        </div>
+
+        <div class="command-card">
+            <h3>Add Files</h3>
+            <code>git add .</code>
+            <p>Adds all files to staging area.</p>
+            <button class="copy-btn">Copy Command</button>
+        </div>
+
+        <div class="command-card">
+            <h3>Commit</h3>
+            <code>git commit -m "message"</code>
+            <p>Saves changes with a message.</p>
+            <button class="copy-btn">Copy Command</button>
+        </div>
+
+        <div class="command-card">
+            <h3>Branch</h3>
+            <code>git branch</code>
+            <p>Displays available branches.</p>
+            <button class="copy-btn">Copy Command</button>
+        </div>
+
+        <div class="command-card">
+            <h3>Checkout</h3>
+            <code>git checkout main</code>
+            <p>Switches to another branch.</p>
+            <button class="copy-btn">Copy Command</button>
+        </div>
+
+        <div class="command-card">
+            <h3>Merge</h3>
+            <code>git merge feature</code>
+            <p>Combines branch changes.</p>
+            <button class="copy-btn">Copy Command</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <span class="tag">GET IN TOUCH</span>
+    <h1>Contact Us</h1>
+
+    <form id="contactForm">
+        <input type="text" id="name"
+            placeholder="Enter your name" required>
+
+        <input type="email" id="email"
+            placeholder="Enter your email" required>
+
+        <textarea id="message"
+            placeholder="Your message" required></textarea>
+
+        <button type="submit" class="btn">
+            Send Message ↗
+        </button>
+    </form>
+
+    <p id="response"></p>
+</section>
+
+<div id="toast"></div>
+
+<footer>
+    <h2>Git<span>Flow.</span></h2>
+    <p>© 2026 GitFlow. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
